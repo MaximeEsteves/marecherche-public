@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Leckerli+One&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-leckerli: "Leckerli One", cursive;
+  --font-geist: "Geist", sans-serif;
+  --breakpoint-xs: 30rem;
+}
+html{
+  scroll-behavior: smooth;
+}

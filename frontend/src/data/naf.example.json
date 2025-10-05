@@ -1,0 +1,88 @@
+{
+  "fields": [
+    "code",
+    "libelle",
+    "gid"
+  ],
+  "layer_name": "insee.codenaf",
+  "nb_results": 732,
+  "table_alias": null,
+  "table_href": "https://data.grandlyon.com/fr/datapusher/ws/rdata/insee.codenaf.json",
+  "values": [
+    {
+      "code": "01.11Z",
+      "gid": 1,
+      "libelle": "Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses"
+    },
+    {
+      "code": "01.12Z",
+      "gid": 2,
+      "libelle": "Culture du riz"
+    },
+    {
+      "code": "01.13Z",
+      "gid": 3,
+      "libelle": "Culture de légumes, de melons, de racines et de tubercules"
+    },
+    {
+      "code": "01.14Z",
+      "gid": 4,
+      "libelle": "Culture de la canne à sucre"
+    },
+    {
+      "code": "01.15Z",
+      "gid": 5,
+      "libelle": "Culture du tabac"
+    },
+    {
+      "code": "01.16Z",
+      "gid": 6,
+      "libelle": "Culture de plantes à fibres"
+    },
+    {
+      "code": "01.19Z",
+      "gid": 7,
+      "libelle": "Autres cultures non permanentes"
+    },
+    {
+      "code": "01.21Z",
+      "gid": 8,
+      "libelle": "Culture de la vigne"
+    },
+    {
+      "code": "01.22Z",
+      "gid": 9,
+      "libelle": "Culture de fruits tropicaux et subtropicaux"
+    },
+    {
+      "code": "01.23Z",
+      "gid": 10,
+      "libelle": "Culture d'agrumes"
+    },
+    {
+      "code": "01.24Z",
+      "gid": 11,
+      "libelle": "Culture de fruits à pépins et à noyau"
+    },
+    {
+      "code": "01.25Z",
+      "gid": 12,
+      "libelle": "Culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque"
+    },
+    {
+      "code": "01.26Z",
+      "gid": 13,
+      "libelle": "Culture de fruits oléagineux"
+    },
+    {
+      "code": "01.27Z",
+      "gid": 14,
+      "libelle": "Culture de plantes à boissons"
+    },
+    {
+      "code": "01.28Z",
+      "gid": 15,
+      "libelle": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques"
+    }
+]
+}

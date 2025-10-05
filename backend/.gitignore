@@ -1,0 +1,10 @@
+# node
+node_modules/
+
+# env
+.env
+
+excelToJson.js
+data/naf.json
+data/romeToNaf.json
+data/rome_naf.xlsx

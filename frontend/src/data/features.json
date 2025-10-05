@@ -1,0 +1,170 @@
+{
+  "firstSection": {
+    "title": "Un meilleur flux de candidature",
+    "subtitle": "Postuler plus rapidement",
+    "description": "Envoyez vos candidatures spontanées avec MaRecherche en 3 étapes simples, rapides et efficaces !",
+    "images": [
+    "public/assets/image-presentation-profil.png", 
+    "public/assets/video-presentation-profil.mp4", 
+    "public/assets/image-recherche-entreprise.png"
+  ],
+    "features": [
+      {
+        "name": "Connexion.",
+        "description": "Connecte-toi gratuitement sur le site pour accéder à ton profil utilisateur.",
+        "icon": "PowerIcon"
+      },
+      {
+        "name": "Profil.",
+        "description": "Complète ton profil utilisateur avec tes coordonnées, mail, CV, activité, type de contrat et ton modèle de message.",
+        "icon": "UserIcon"
+      },
+      {
+        "name": "Recherche & Postule.",
+        "description": "Indique le secteur d'activité souhaité et une localisation. Les entreprises correspondant à ta recherche apparaîtront, tu pourras consulter leur description et envoyer ta candidature en 1 clic !",
+        "icon": "RocketLaunchIcon"
+      }
+    ]
+  },
+
+  "secondSection": {
+    "title": "Un réseau d'entreprises à portée de main",
+    "subtitle": "Trouvez votre opportunité",
+    "description": "Avec MaRecherche, explorez des milliers d’entreprises partenaires prêtes à accueillir des stagiaires, alternants et salariés motivés.",
+    "images": [
+    "public/assets/image-presentation-naf.png",
+    "public/assets/image-recherche-entreprise-mobile.png", 
+    "public/assets/image-presentation-modele.png"
+  ],
+    "features": [
+      {
+        "name": "Large choix.",
+        "description": "Accédez à une base d’entreprises dans tous les secteurs d'activité",
+        "icon": "UserIcon"
+      },
+      {
+        "name": "Filtres intelligents.",
+        "description": "Utilisez des filtres précis (localisation, secteur, distance) pour affiner votre recherche.",
+        "icon": "UserIcon"
+      },
+      {
+        "name": "Modèles adaptées.",
+        "description": "Choisissez parmi plusieurs modèles de messages personnalisables pour chaque type de candidature.",
+        "icon": "UserIcon"
+      }
+    ]
+  },
+  "thirdSection": {
+    "pages": [
+      {
+        "title": "Votre CV",
+        "subtitle": "Besoin de conseil pour décrocher un entretien ?",
+        "description": "Décrocher un entretien d'embauche est une étape cruciale dans votre recherche d'emploi. Un CV optimisé et personnalisé peut faire toute la différence.",
+        "images": [
+          
+          "public/assets/image-conseil/image-cv-1.jpg",
+          "public/assets/image-conseil/image-cv-2.jpg",
+          "public/assets/image-conseil/image-cv-3.jpg"
+        ],
+        "features": [
+          {
+            "name": "Personnalisez-le pour chaque offre.",
+            "description": "Adaptez votre CV en fonction du poste visé en mettant en avant les compétences et expériences les plus pertinentes. Utilisez les mots-clés de l'annonce pour passer les filtres des logiciels de recrutement (ATS).",
+            "icon": "UserIcon"
+          },
+          {
+            "name": "Privilégiez la clarté et la concision.",
+            "description": "Limitez-vous à une ou deux pages maximum. Utilisez une mise en page aérée, des titres clairs et des puces pour faciliter la lecture. Les recruteurs passent en moyenne 6 secondes sur un CV lors du premier tri.",
+            "icon": "DocumentTextIcon"
+          },
+          {
+            "name": "Quantifiez vos réalisations.",
+            "description": "Plutôt que de lister vos tâches, mettez en avant vos résultats concrets : \"Augmentation du chiffre d'affaires de 25%\" ou \"Gestion d'une équipe de 10 personnes\" sont bien plus percutants.",
+            "icon": "ChartBarIcon"
+          }
+        ]
+      },
+      {
+        "title": "Votre image digitale",
+        "subtitle": "Besoin de conseil pour décrocher un entretien ?",
+        "description": "Soignez votre présence en ligne, c'est souvent le premier contact avec les recruteurs.",
+        "images": [
+          "public/assets/image-conseil/image-web-1.jpg",
+          "public/assets/image-conseil/image-web-2.jpg",
+          "public/assets/image-conseil/image-web-3.jpg"
+        ],
+        "features": [
+          {
+            "name": "Professionnalisez votre profil LinkedIn.",
+            "description": "Assurez-vous que votre profil est complet, avec une photo professionnelle, un titre accrocheur et un résumé convaincant. Activez le mode \"ouvert aux opportunités\" pour signaler aux recruteurs que vous êtes disponible.",
+            "icon": "BriefcaseIcon"
+          },
+          {
+            "name": "Nettoyez vos réseaux sociaux.",
+            "description": "Les recruteurs vérifient souvent les profils des candidats. Assurez-vous que votre présence en ligne reflète une image professionnelle et cohérente. Supprimez ou rendez privés les contenus inappropriés.",
+            "icon": "ShieldCheckIcon"
+          },
+          {
+            "name": "Engagez-vous dans votre domaine.",
+            "description": "Partagez des articles, commentez des publications, participez à des discussions professionnelles. Cela démontre votre intérêt et votre expertise dans votre secteur et vous rend visible auprès des recruteurs.",
+            "icon": "ChatBubbleLeftRightIcon"
+          }
+        ]
+      },
+      {
+        "title": "Préparez-vous",
+        "subtitle": "Besoin de conseil pour décrocher un entretien ?",
+        "description": "Préparez-vous, montrez que vous connaissez l'entreprise et présentez votre parcours clairement.",
+        "images": [
+          "public/assets/image-conseil/image-entretien-1.jpg",
+          "public/assets/image-conseil/image-entretien-2.jpg",
+          "public/assets/image-conseil/image-entretien-3.jpg"
+        ],
+        "features": [
+          {
+            "name": "Renseignez-vous sur l'entreprise.",
+            "description": "Consultez son site web, ses actualités, ses valeurs et ses projets récents. Cette connaissance transparaîtra dans votre lettre de motivation et pourra être un atout décisif lors d'un premier contact téléphonique.",
+            "icon": "MagnifyingGlassIcon"
+          },
+          {
+            "name": "Travaillez votre pitch.",
+            "description": "Préparez une présentation concise et percutante de votre parcours et de vos objectifs professionnels. Vous pourriez être amené à vous présenter lors d'un appel de présélection ou d'une rencontre informelle.",
+            "icon": "SpeakerWaveIcon"
+          },
+          {
+            "name": "Restez positif et persévérant.",
+            "description": "La recherche d'emploi peut être longue et comporter des refus. Chaque candidature est une opportunité d'apprentissage. Analysez vos retours, ajustez votre approche et gardez votre motivation intacte.",
+            "icon": "SparklesIcon"
+          }
+        ]
+      },
+      {
+        "title": "Le réseau",
+        "subtitle": "Besoin de conseil pour décrocher un entretien ?",
+        "description": "Plus de 70% des offres d'emploi ne sont pas publiées, développez votre réseau pour y accéder.",
+        "images": [
+          "public/assets/image-conseil/image-reseaux-1.jpg",
+          "public/assets/image-conseil/image-reseaux-2.jpg",
+          "public/assets/image-conseil/image-reseaux-3.jpg"
+        ],
+        "features": [
+          {
+            "name": "Sollicitez vos contacts.",
+            "description": "Prévenez votre réseau que vous êtes en recherche active. Vos anciens collègues, professeurs, camarades et amis peuvent avoir connaissance d'opportunités ou vous recommander auprès de leurs contacts.",
+            "icon": "UserGroupIcon"
+          },
+          {
+            "name": "Participez à des événements professionnels.",
+            "description": "Salons de l'emploi, conférences, afterworks professionnels et webinaires sont autant d'occasions de rencontrer des recruteurs et de vous faire connaître dans votre secteur d'activité.",
+            "icon": "CalendarDaysIcon"
+          },
+          {
+            "name": "Osez les candidatures spontanées ciblées.",
+            "description": "Identifiez les entreprises qui vous intéressent vraiment et contactez directement les responsables du recrutement ou les managers via LinkedIn avec un message personnalisé et authentique.",
+            "icon": "PaperAirplaneIcon"
+          }
+        ]
+      }
+    ]
+  }
+}
