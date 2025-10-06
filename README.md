@@ -1,5 +1,6 @@
 # Présentation courte
 marecherche-public est une application web pour rechercher et postuler des entreprises (annonces / profils). Architecture full‑stack : backend Node.js/Express qui expose une API et frontend TypeScript + Vite (React). Conçue pour être simple à déployer et à tester localement.
+<img width="1893" height="905" alt="image" src="https://github.com/user-attachments/assets/fe2e1bd3-7e5d-4470-adb2-e07247ee1237" />
 
 # Prérequis
 - Node.js (>= 16 recommandé)
